@@ -1,3 +1,3 @@
-use("sendan/keiyu", [:main])
+use("keiyu", [:main])
 
 main

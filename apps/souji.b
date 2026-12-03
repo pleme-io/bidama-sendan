@@ -1,3 +1,3 @@
-use("sendan/kakehashi/souji", [:main])
+use("kakehashi/souji", [:main])
 
 main

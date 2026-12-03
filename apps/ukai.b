@@ -1,3 +1,3 @@
-use("sendan/ukai", [:main])
+use("ukai", [:main])
 
 main

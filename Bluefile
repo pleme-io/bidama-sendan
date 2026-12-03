@@ -1,6 +1,12 @@
 package("bidama-sendan", "0.1.0")
 
 packages("bidamas")
+source("kakehashi", "github:pleme-io/bidama-kakehashi", "bidamas")
+source("keiyu", "github:pleme-io/bidama-keiyu", "bidamas")
+source("shinsatsu", "github:pleme-io/bidama-shinsatsu", "bidamas")
+source("toride", "github:pleme-io/bidama-toride", "bidamas")
+source("ukai", "github:pleme-io/bidama-ukai", "bidamas")
+source("utsushi", "github:pleme-io/bidama-utsushi", "bidamas")
 tool("git")
 tool("curl")
 tool("openssh")
@@ -13,5 +19,3 @@ app("kirikae", "apps/kirikae.b")
 app("keiyu", "apps/keiyu.b")
 app("ukai", "apps/ukai.b")
 app("toride", "apps/toride.b")
-
-check("heni-mutations", "gen/heni-gate.b", ["heni"])

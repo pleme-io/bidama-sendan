@@ -1,3 +1,3 @@
-use("sendan/toride", [:main])
+use("toride", [:main])
 
 main

@@ -1,13 +1,38 @@
 {
   "schema": 1,
-  "bluefile_b3": "b3:3863508edf6aad216e36ea3fd00dbe501cb071f370b0bae953694ab93a1bd9a4",
+  "bluefile_b3": "b3:f5114c20a6f9a343a581f30e9570f5483941de8ac9deccebde5c91e620e879fd",
   "manifest": {
     "schema": 1,
     "name": "bidama-sendan",
     "version": "0.1.0",
     "needs": {},
     "when": "anytime",
-    "sources": {},
+    "sources": {
+      "kakehashi": {
+        "url": "github:pleme-io/bidama-kakehashi",
+        "dir": "bidamas"
+      },
+      "keiyu": {
+        "url": "github:pleme-io/bidama-keiyu",
+        "dir": "bidamas"
+      },
+      "shinsatsu": {
+        "url": "github:pleme-io/bidama-shinsatsu",
+        "dir": "bidamas"
+      },
+      "toride": {
+        "url": "github:pleme-io/bidama-toride",
+        "dir": "bidamas"
+      },
+      "ukai": {
+        "url": "github:pleme-io/bidama-ukai",
+        "dir": "bidamas"
+      },
+      "utsushi": {
+        "url": "github:pleme-io/bidama-utsushi",
+        "dir": "bidamas"
+      }
+    },
     "packages": [
       "bidamas"
     ],
@@ -27,14 +52,7 @@
         "linux"
       ]
     },
-    "checks": {
-      "heni-mutations": {
-        "file": "gen/heni-gate.b",
-        "inputs": [
-          "heni"
-        ]
-      }
-    },
+    "checks": {},
     "apps": {
       "keiyu": {
         "file": "apps/keiyu.b"
@@ -60,5 +78,42 @@
     },
     "catalog": null
   },
-  "sources": {}
+  "sources": {
+    "kakehashi": {
+      "url": "github:pleme-io/bidama-kakehashi",
+      "rev": "42b3f7646d1b44b3799f3bf0693bd0ebd2a72418",
+      "narHash": "sha256-e/SSbFJioRs6Yk8rokL8RwZkx1OTXqUDzKX+dgYFuc4=",
+      "storePath": "/nix/store/jxc51v91kw09z36raaswvrlsvhc99n0g-source"
+    },
+    "keiyu": {
+      "url": "github:pleme-io/bidama-keiyu",
+      "rev": "7af46aa48b3453cd038685c42d9ff2843edb3937",
+      "narHash": "sha256-vPXQwv9Dfdnt44aWgYV0y7QsskCRkQiWPgqv5p9tGfs=",
+      "storePath": "/nix/store/md0hf35zy8irq6d2r4cvcai5jixjrahn-source"
+    },
+    "shinsatsu": {
+      "url": "github:pleme-io/bidama-shinsatsu",
+      "rev": "419db51a9f8741dbb57fc65baa0485bfac218434",
+      "narHash": "sha256-iHjgCDEQT58Hr555cf+K9f31GDuvuXga8UYKElhCOE4=",
+      "storePath": "/nix/store/76chip2g0gc6nsl6xm1n2v81cd0mnlnz-source"
+    },
+    "toride": {
+      "url": "github:pleme-io/bidama-toride",
+      "rev": "f8839b8766458b6583b05a9a0c3e1abd62671750",
+      "narHash": "sha256-s66qcqoqVy5I5zNWkvsXJP+VERmMJqWv8qfxxYvTV1s=",
+      "storePath": "/nix/store/pwi3888l1k5rkd485dfz02zykpqzi4zs-source"
+    },
+    "ukai": {
+      "url": "github:pleme-io/bidama-ukai",
+      "rev": "16b295d496823af84dfbfe9b3a00249afa2843da",
+      "narHash": "sha256-9dQHZdQ6iy49bIZ5LQIHbtdJ+IiPPbYTHgmA0plsWaI=",
+      "storePath": "/nix/store/13sbw83n39kzyfw1514s0fjcximqzhlw-source"
+    },
+    "utsushi": {
+      "url": "github:pleme-io/bidama-utsushi",
+      "rev": "59ddd1a8f4ca45f88cd75e05613c4f12c6abe021",
+      "narHash": "sha256-WOZKIiAfic82wZT8+0AlqgO4SaJm9VI3cKtX9Mrk/SM=",
+      "storePath": "/nix/store/1dfn254ngxkg0f6rpbm7w3qqxk1ji390-source"
+    }
+  }
 }
