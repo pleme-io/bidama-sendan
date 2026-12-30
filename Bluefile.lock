@@ -81,27 +81,27 @@
   "sources": {
     "kakehashi": {
       "url": "github:pleme-io/bidama-kakehashi",
-      "rev": "8d3d4845ac96a6565babfd3b12f9b29e577f91b4",
-      "narHash": "sha256-F3dKe3T+Njm35L3Tfp9XpCRF92HsYNZ5Sl9yVxMgrM0=",
-      "storePath": "/nix/store/bnaf3kirrizf3djfr0pshkklcn0gj44a-source"
+      "rev": "35a22bae61dc7f4e5499757a721c0c4752cf816e",
+      "narHash": "sha256-pvlzno7z0EPt/xsRbwX4rK6KCHD+AsEsSr6ZP34GiK0=",
+      "storePath": "/nix/store/31kdhbdb1cg0fchv6pw6v6f8bl5v5mab-source"
     },
     "keiyu": {
       "url": "github:pleme-io/bidama-keiyu",
-      "rev": "35b7f9f3f93a9580ee041d130871a0858b19582a",
-      "narHash": "sha256-ga/3L1bsiQHq4yxnUZKj5BD68nL/oRQzaRY7BRaMVn0=",
-      "storePath": "/nix/store/q68jr5a8mfj63983c0lz8391r2y9874l-source"
+      "rev": "e1a8e37bd9cec55f939786a8e1b3b397e2e288dc",
+      "narHash": "sha256-X51/AH+/P8tyftuanStFiEP+IoOsFtod6xYK+I84cSA=",
+      "storePath": "/nix/store/nj5d1xb42x35qjy8nhvadwn5jl5s89sq-source"
     },
     "shinsatsu": {
       "url": "github:pleme-io/bidama-shinsatsu",
-      "rev": "f752341b238b9cf9cde5f183f98aff7242b8496e",
-      "narHash": "sha256-HjIUvaH2h1emtzSZ6iJygeFiRJjTEhWa79XDo5uCLaY=",
-      "storePath": "/nix/store/dafm05ng4bhd1mmq09qzlcbybca8b80v-source"
+      "rev": "b0e67688aaff2f30db721bf6369fe8e88d917ee2",
+      "narHash": "sha256-ECUKQ/UKnHyxlac+O3e0ZWIbvoCG8ML2JFh0a1+r3nU=",
+      "storePath": "/nix/store/cccw2vyk0nbr58lbqngj4h881mz9c45f-source"
     },
     "toride": {
       "url": "github:pleme-io/bidama-toride",
-      "rev": "02ac40c5f524716d7ac3c8fc40ce6e03ce556c16",
-      "narHash": "sha256-8NoOq5Cslx0aoxHUET8D4NAWf1A8GaAvynhkx/7LHuQ=",
-      "storePath": "/nix/store/0ssiv2vn238a4mfijv7rpk44x1alssw4-source"
+      "rev": "a0f48f233a018eea5b70e4d93b7866c644c6f7ff",
+      "narHash": "sha256-KFWXPv7pb8OXrss3z1DLmYPV2k+JvYF4ekPRUw3egTY=",
+      "storePath": "/nix/store/7gqjxncgisiajf1larj21ic93lahxx42-source"
     },
     "ukai": {
       "url": "github:pleme-io/bidama-ukai",
@@ -111,9 +111,9 @@
     },
     "utsushi": {
       "url": "github:pleme-io/bidama-utsushi",
-      "rev": "46f057b213ff81f5c27eae2eab380171c31aae65",
-      "narHash": "sha256-pP2QNWT9s+R4cejkPHIPSl+Lx0Ofdinx12SM7WMCMyY=",
-      "storePath": "/nix/store/vc9wfmyh6hsflmlmxc4aw01p74h1v775-source"
+      "rev": "3e8c9824959a6859126b0347647acfb63d14ecf4",
+      "narHash": "sha256-vr7v1KduvxdhJ0Wn95fCsd2XottR+Wb8FdzjfhqwAo0=",
+      "storePath": "/nix/store/zbryfklxw19d80j9nsk8yji80qd100d2-source"
     }
   }
 }
